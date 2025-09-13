@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juego de Memoria</title>
+    <link rel="stylesheet" href="juego.css">
+</head>
+<body>
+    <div id="time-up-modal" class="modal">
+    <div class="modal-content">
+        <h2>¡Tiempo Agotado! ⏱️</h2>
+        <p>No lograste completar el juego a tiempo. ¡Inténtalo de nuevo!</p>
+        <button id="time-up-close-button" class="close-button">Cerrar</button>
+    </div>
+</div>
+
+    <div class="game-container">
+        <h1>Juego de Memoria</h1>
+        <div class="controls">
+            <p>Intentos: <span id="attempts">0</span></p>
+            <p>Tiempo: <span id="timer">0s</span></p>
+        </div>
+        
+        <div class="game-board" id="game-board">
+            </div>
+
+        <button id="reset-button">Reiniciar</button>
+    </div>
+
+    <div class="modal" id="win-modal">
+        <div class="modal-content">
+            <h2>¡Felicidades!</h2>
+            <p>Has encontrado todas las parejas.</p>
+            <p>Intentos: <span id="final-attempts"></span></p>
+            <p>Tiempo: <span id="final-time"></span></p>
+            <button id="modal-close-button">Cerrar</button>
+        </div>
+    </div>
+
+    <script src="juego.js"></script>
+</body>
+</html>

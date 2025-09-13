@@ -1,0 +1,340 @@
+:root {
+    --primary-color: #2c3e50;    /* Azul medianoche (elegante y oscuro) */
+    --secondary-color: #34495e;  /* Azul grisáceo (complementario) */
+    --background-color: #f4f7f6; /* Blanco roto (fondo claro) */
+    --text-color: #1a1a1a;       /* Negro casi total para el texto */
+    --highlight-color: #3498db;  /* Azul vibrante (para destacar) */
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    color: var(--text-color);
+    background-color: var(--background-color);
+}
+
+/* Utilidad para centrar */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+/* Estructura semántica */
+header {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 1rem 0;
+    text-align: center;
+    animation: fadeIn 1s ease-in-out;
+    border-bottom: 2px solid var(--highlight-color);
+}
+
+header h1 {
+    margin: 0;
+    font-weight: 700;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 1rem;
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: var(--highlight-color);
+}
+
+main section {
+    padding: 4rem 0;
+}
+
+/* Diseño de secciones */
+.hero {
+    background-image: linear-gradient(rgba(52, 73, 94, 0.8), rgba(44, 62, 80, 0.8)),
+        url('https://placehold.co/1920x1080/2c3e50/3498db?text=Espacio+y+Tiempo');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 6rem 1.5rem;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5);
+}
+
+.hero h2 {
+    font-size: 2.5rem;
+    margin-top: 0;
+    animation: slideInFromLeft 1s ease-out;
+    text-shadow: 0 0 10px rgba(52, 152, 219, 0.7);
+}
+
+.hero p {
+    font-size: 1.2rem;
+    max-width: 600px;
+    margin: 1.5rem auto;
+    animation: slideInFromRight 1s ease-out;
+}
+
+.btn {
+    background-color: var(--highlight-color);
+    color: white;
+    padding: 0.75rem 2rem;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 700;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.btn:hover {
+    transform: translateY(-3px) scale(1.05);
+    background-color: #2980b9;
+}
+
+.features {
+    background-color: var(--f4f7f6);
+}
+
+.features .grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    text-align: center;
+}
+
+.feature-card {
+    background-color: #ecf0f1;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.feature-card h3 {
+    color: var(--primary-color);
+}
+
+.about,
+.testimonials {
+    background-color: var(--background-color);
+}
+
+.about img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.5s ease;
+}
+
+.about img:hover {
+    transform: scale(1.02);
+}
+
+.testimonials {
+    background-color: #ecf0f1;
+    text-align: center;
+}
+
+.testimonial-card {
+    background-color: var(--background-color);
+    padding: 1.5rem;
+    margin: 1rem auto;
+    max-width: 600px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.contact {
+    background-color: var(--primary-color);
+    color: white;
+    border-top: 2px solid var(--highlight-color);
+}
+
+.contact .form-container {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.contact h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border-radius: 5px;
+    border: none;
+    font-family: inherit;
+    background-color: #bdc3c7;
+    color: var(--text-color);
+}
+
+.form-field {
+    position: relative;
+}
+
+.error-message {
+    color: #FF5252;
+    font-size: 0.8rem;
+    margin-top: 0.25rem;
+    position: absolute;
+    left: 0;
+    bottom: -1.5rem;
+    display: none;
+}
+
+.confetti-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1000;
+}
+
+.confetti {
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    background-color: var(--highlight-color);
+    opacity: 0;
+    animation: fall 2s ease-in-out forwards;
+}
+
+/* Modal de éxito */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+    border: 2px solid var(--highlight-color);
+}
+
+/* Pie de página */
+footer {
+    background-color: #ecf0f1;
+    color: var(--text-color);
+    text-align: center;
+    padding: 1.5rem 0;
+}
+
+footer nav ul {
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+/* Animaciones */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideInFromLeft {
+    from {
+        transform: translateX(-100%);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideInFromRight {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes fall {
+    from {
+        transform: translateY(-100px) rotateZ(0deg);
+        opacity: 1;
+    }
+
+    to {
+        transform: translateY(100vh) rotateZ(720deg);
+        opacity: 0;
+    }
+}
+
+/* Responsive */
+@media (min-width: 768px) {
+    .about-content {
+        display: flex;
+        align-items: center;
+        gap: 2rem;
+    }
+
+    .about-content img {
+        width: 50%;
+    }
+
+    .about-content .text-content {
+        flex: 1;
+    }
+}
+
+@media (max-width: 767px) {
+    .hero h2 {
+        font-size: 2rem;
+    }
+
+    nav ul {
+        flex-direction: column;
+    }
+}

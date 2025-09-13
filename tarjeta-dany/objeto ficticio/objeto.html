@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus - Tu Agencia de Viajes Cuánticos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="objeto.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Nexus</h1>
+            <nav>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#caracteristicas">Características</a></li>
+                    <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero">
+            <div class="container">
+                <h2>Explora lo inimaginable. Viaja a través del continuo espacio-tiempo.</h2>
+                <p>Nexus es tu portal personal a cualquier época y lugar del universo.</p>
+                <a href="#contacto" class="btn">Comienza tu viaje</a>
+            </div>
+        </section>
+
+        <section id="caracteristicas" class="features">
+            <div class="container">
+                <h2>Explora la Galaxia (o cualquier línea temporal)</h2>
+                <div class="grid-container">
+                    <article class="feature-card">
+                        <h3>Viajes personalizados</h3>
+                        <p>Elige tu destino, desde la antigua Roma hasta las colonias de Marte.</p>
+                    </article>
+                    <article class="feature-card">
+                        <h3>Simulaciones cuánticas</h3>
+                        <p>Experimenta escenarios históricos o futuros sin salir de la seguridad de tu hogar.</p>
+                    </article>
+                    <article class="feature-card">
+                        <h3>Guías con IA</h3>
+                        <p>Nuestros guías cuánticos te asistirán en cada paso de tu aventura.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="nosotros" class="about">
+            <div class="container">
+                <h2>Nuestra Misión</h2>
+                <article class="about-content">
+                    <img src="https://placehold.co/600x400/2E7D32/AEEA00?text=Explorador+del+Tiempo"
+                        alt="Persona explorando un portal temporal">
+                    <div class="text-content">
+                        <p>En Nexus, creemos que el futuro (y el pasado) debe ser para todos. Nuestra misión
+                            es garantizar que el viaje a través del tiempo y el espacio sea segura
+                            y confiable para que cada persona pueda experimentar las maravillas del multiverso.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="contacto" class="contact">
+            <div class="container">
+                <h2>Comienza tu viaje.</h2>
+                <div class="form-container">
+                    <form id="contact-form" novalidate>
+                        <div class="form-field">
+                            <label for="name" class="sr-only">Nombre</label>
+                            <input type="text" id="name" name="name" placeholder="Tu Nombre Galáctico" required>
+                            <span class="error-message" id="name-error">El nombre es obligatorio.</span>
+                        </div>
+                        <div class="form-field">
+                            <label for="email" class="sr-only">Correo electrónico</label>
+                            <input type="email" id="email" name="email" placeholder="Tu Correo Cuántico" required>
+                            <span class="error-message" id="email-error">Introduce un correo válido.</span>
+                        </div>
+                        <div class="form-field">
+                            <label for="message" class="sr-only">Mensaje</label>
+                            <textarea id="message" name="message" rows="4"
+                                placeholder="¿Qué lugar te gustaría visitar?" required></textarea>
+                            <span class="error-message" id="message-error">El mensaje es obligatorio.</span>
+                        </div>
+                        <button type="submit" class="btn" id="subscribe-btn">Regístrate para tu consulta</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="confetti-container" class="confetti-container"></div>
+    <div id="success-modal" class="modal">
+        <div class="modal-content">
+            <h3>¡Registro exitoso!</h3>
+            <p>Un agente cuántico se pondrá en contacto contigo pronto.</p>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2042 Nexus. Todos los derechos temporales reservados.</p>
+        </div>
+    </footer>
+
+    <script src="objeto.js"></script>
+</body>
+</html>
